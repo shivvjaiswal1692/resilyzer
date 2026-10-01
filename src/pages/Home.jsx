@@ -1,7 +1,12 @@
 import React from 'react'
+import Hero from '../components/Hero'
+import Input from '../components/Input'
 
 export default function Home() {
   return (
-    <div>Home</div>
+    <div>
+      <Hero />
+      <Input />
+    </div>
   )
 }
